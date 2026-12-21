@@ -18,7 +18,7 @@ export const gameData: GameData = {
       // Hanna
       "Hanna/board_games.png",
       "Hanna/mixer.png",
-      "Hanna/salsa.png",
+      "Hanna/salsa.gif",
       "Hanna/tea.png",
 
       // Hauke
@@ -78,7 +78,7 @@ export const gameData: GameData = {
           description: "Hanna's pastimes: salsa, board games, dj-mixer, tea 🍵",
           final_photo: "Hanna/Hanna.png",
           className: "Hanna",
-          images: ["Hanna/salsa.png",
+          images: ["Hanna/salsa.gif",
               "Hanna/tea.png",
               "Hanna/board_games.png",
               "Hanna/mixer.png",],
@@ -155,10 +155,10 @@ export const gameData: GameData = {
         {text: "Ja, bijna! [Yes, almost!]", audio: "Noeska.m4a", author: "Noeska"},
         {text: "Nur noch eins! [Just one more!]", audio: "Thomas.m4a", author: "Thomas"},
         {text: "Des geht nå bessa [You can do better]", audio: "Helwig.m4a", author: "Helwig"},
-        {text: "E e [no]", audio: "e_e_(no).wav", author: "Hauke"},
+        {text: "E e [no]", audio: "e_e.wav", author: "Hauke"},
         {text: "No!", audio: "no.wav", author: "Laura"},
         // original spelling: "Špatně" (Š and ě are not in the Christmas font)
-        {text: "Spatne [Wrong]", audio: "špatně_(wrong).wav", author: "Jan"}
+        {text: "Spatne [Wrong]", audio: "spatne.wav", author: "Jan"}
     ],
     messagesCorrect: [
         {text: "Чудова робота [Great job]", audio: "Hanna.m4a", author: "Hanna"},
@@ -170,6 +170,6 @@ export const gameData: GameData = {
         {text: "Wheeee!", audio: "wheeee_(happy).wav", author: "Hauke"},
         {text: "Yes!", audio: "yes.wav", author: "Laura"},
         // original spelling: "Dobře" (ř is not in the Christmas font)
-        {text: "Dobre [Correct]", audio: "dobře_(correct).wav", author: "Jan"}
+        {text: "Dobre [Correct]", audio: "dobre.wav", author: "Jan"}
     ]
 };
